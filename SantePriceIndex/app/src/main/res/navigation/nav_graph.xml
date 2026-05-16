@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="com.mindmatrix.santepriceindex.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"/>
+    <fragment android:id="@+id/calculatorFragment"
+        android:name="com.mindmatrix.santepriceindex.ui.calculator.CalculatorFragment"
+        android:label="@string/title_calculator"/>
+    <fragment android:id="@+id/trendsFragment"
+        android:name="com.mindmatrix.santepriceindex.ui.trends.TrendsFragment"
+        android:label="@string/title_trends"/>
+    <fragment android:id="@+id/historyFragment"
+        android:name="com.mindmatrix.santepriceindex.ui.history.HistoryFragment"
+        android:label="@string/title_history"/>
+    <fragment android:id="@+id/settingsFragment"
+        android:name="com.mindmatrix.santepriceindex.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"/>
+</navigation>

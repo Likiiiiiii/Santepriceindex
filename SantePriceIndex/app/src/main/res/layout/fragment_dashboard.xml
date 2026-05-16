@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/colorBackground">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@color/colorPrimary"
+        android:padding="12dp" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tvTotalProducts" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="#FFFFFF"
+                android:textSize="16sp" android:textStyle="bold" android:text="12 Products"/>
+            <TextView android:id="@+id/tvLastUpdated" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="#C8E6C9"
+                android:textSize="11sp" android:text="Last synced: --"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnRefresh" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="↻ Refresh"
+            android:backgroundTint="#FF8F00" android:textColor="#000000"
+            android:textStyle="bold" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnPriceBoard" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="📋 Board"
+            android:backgroundTint="#FFFFFF" android:textColor="#1B5E20" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvProducts"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:padding="8dp" android:clipToPadding="false"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

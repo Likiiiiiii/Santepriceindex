@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="6dp" app:cardCornerRadius="12dp" app:cardElevation="4dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp" android:gravity="center">
+
+        <TextView android:id="@+id/tvEmoji" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="36sp" android:text="🥬"/>
+
+        <TextView android:id="@+id/tvProductName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp"
+            android:textStyle="bold" android:textColor="@color/textPrimary"
+            android:maxLines="1" android:ellipsize="end"/>
+
+        <TextView android:id="@+id/tvKannadaName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="11sp"
+            android:textColor="@color/textSecondary"/>
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center" android:layout_marginTop="6dp">
+            <TextView android:id="@+id/tvPrice" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="22sp"
+                android:textStyle="bold" android:textColor="@color/colorPrimary"/>
+            <TextView android:id="@+id/tvUnit" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="12sp"
+                android:textColor="@color/textSecondary" android:layout_marginStart="2dp"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvPriceChange" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="12sp" android:textStyle="bold"/>
+
+        <TextView android:id="@+id/tvTrend" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="11sp"
+            android:textColor="@color/textSecondary"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

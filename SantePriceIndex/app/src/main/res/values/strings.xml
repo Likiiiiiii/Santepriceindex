@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sante Price Index</string>
+    <string name="title_dashboard">ಬೆಲೆ ಪಟ್ಟಿ / Price Watch</string>
+    <string name="title_calculator">ಲಾಭ ಲೆಕ್ಕ / Profit Calc</string>
+    <string name="title_trends">ಟ್ರೆಂಡ್ / Trends</string>
+    <string name="title_history">ಇತಿಹಾಸ / History</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್ / Settings</string>
+    <string name="refresh">↻ Refresh</string>
+    <string name="price_board">📋 Price Board</string>
+</resources>

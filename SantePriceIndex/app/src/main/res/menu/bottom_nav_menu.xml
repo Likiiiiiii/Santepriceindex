@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/dashboardFragment" android:title="Prices" android:icon="@drawable/ic_prices"/>
+    <item android:id="@+id/calculatorFragment" android:title="Profit" android:icon="@drawable/ic_calculator"/>
+    <item android:id="@+id/trendsFragment" android:title="Trends" android:icon="@drawable/ic_trends"/>
+    <item android:id="@+id/historyFragment" android:title="History" android:icon="@drawable/ic_history"/>
+    <item android:id="@+id/settingsFragment" android:title="Settings" android:icon="@drawable/ic_settings"/>
+</menu>

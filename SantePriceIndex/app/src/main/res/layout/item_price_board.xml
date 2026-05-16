@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:padding="12dp"
+    android:gravity="center_vertical" android:background="#111111"
+    android:layout_margin="4dp">
+
+    <TextView android:id="@+id/tvBoardEmoji" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="32sp"
+        android:layout_marginEnd="12dp"/>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tvBoardName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textColor="#FFFFFF"
+            android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvBoardKannada" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textColor="#AAAAAA"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="end">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/tvBoardPrice" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="#FFD600"
+                android:textSize="36sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvBoardTrend" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="#4CAF50"
+                android:textSize="24sp" android:layout_marginStart="8dp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvBoardUnit" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textColor="#AAAAAA"
+            android:textSize="13sp" android:gravity="end"/>
+    </LinearLayout>
+</LinearLayout>
